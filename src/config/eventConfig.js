@@ -29,7 +29,8 @@
 // import ActiveEvent from '../components/EventDecorations/events/EidAlAdha';
 // import ActiveEvent from '../components/EventDecorations/events/NewYear';
 // import ActiveEvent from '../components/EventDecorations/events/JordanIndependenceDay';
-import ActiveEvent from '../components/EventDecorations/events/StarField';
+// import ActiveEvent from '../components/EventDecorations/events/StarField';
+import ActiveEvent from '../components/EventDecorations/events/Christmas';
 
 const eventConfig = {
   /** ← Swap the variable name here to match your import above, or set null */
